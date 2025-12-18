@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #f8c8dc; /* pink */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* breathing room */
+.wrapper {
+  padding: 40px;
+}
+
+/* book container */
+#book {
+  width: 360px;
+  height: 260px;
+  background: #fff;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.35);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+/* subtle spine — NOT page */
+#book::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 10px;
+  transform: translateX(-50%);
+  background: linear-gradient(
+    to right,
+    rgba(0,0,0,0.2),
+    rgba(255,255,255,0.05),
+    rgba(0,0,0,0.2)
+  );
+  pointer-events: none;
+}
